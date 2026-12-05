@@ -1,0 +1,6 @@
+{
+  "name": "Nakshamanjari — Art · Craft · Elegance",
+  "description": "Handcrafted Bengali art, heritage jewellery, kantha textiles, and artisan home decor boutique.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

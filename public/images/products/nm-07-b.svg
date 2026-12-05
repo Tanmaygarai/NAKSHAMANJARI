@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" width="600" height="720">
+  
+  <defs>
+    <radialGradient id="studioBg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#FFFBF0"/>
+      <stop offset="65%" stop-color="#F7EBD2"/>
+      <stop offset="100%" stop-color="#EDD8B1"/>
+    </radialGradient>
+    <linearGradient id="goldLeaf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCEAB8"/>
+      <stop offset="35%" stop-color="#D9A13B"/>
+      <stop offset="70%" stop-color="#B07A1C"/>
+      <stop offset="100%" stop-color="#F1D078"/>
+    </linearGradient>
+    <linearGradient id="goldWarm" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8C5D12"/>
+      <stop offset="50%" stop-color="#E5B95C"/>
+      <stop offset="100%" stop-color="#FFF0BF"/>
+    </linearGradient>
+    <linearGradient id="maroonSilk" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B182C"/>
+      <stop offset="55%" stop-color="#6B0F1F"/>
+      <stop offset="100%" stop-color="#3F0610"/>
+    </linearGradient>
+    <linearGradient id="sholaWhite" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#F7F1E3"/>
+      <stop offset="100%" stop-color="#E4D7BE"/>
+    </linearGradient>
+    <linearGradient id="terracotta" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D47451"/>
+      <stop offset="60%" stop-color="#AA492A"/>
+      <stop offset="100%" stop-color="#762C15"/>
+    </linearGradient>
+    <linearGradient id="woodWarm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A86B3E"/>
+      <stop offset="60%" stop-color="#7A4522"/>
+      <stop offset="100%" stop-color="#4E2A12"/>
+    </linearGradient>
+    <linearGradient id="bamboo" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2DFAF"/>
+      <stop offset="60%" stop-color="#D7B772"/>
+      <stop offset="100%" stop-color="#AE8B45"/>
+    </linearGradient>
+    <radialGradient id="dropShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3A1F1A" stop-opacity="0.24"/>
+      <stop offset="70%" stop-color="#3A1F1A" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#3A1F1A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="flameGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFBE0"/>
+      <stop offset="40%" stop-color="#FFB72B"/>
+      <stop offset="100%" stop-color="#D9531E" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="silkWeave" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 4h8M4 0v8" stroke="#C8932E" stroke-opacity="0.08" stroke-width="0.6"/>
+    </pattern>
+    <pattern id="gamchaCheck" width="14" height="14" patternUnits="userSpaceOnUse">
+      <rect width="14" height="14" fill="#FFFFFF"/>
+      <rect width="7" height="14" fill="#B71C2B" opacity="0.82"/>
+      <rect width="14" height="7" fill="#B71C2B" opacity="0.65"/>
+    </pattern>
+  </defs>
+
+  <rect width="600" height="720" fill="url(#studioBg)"/>
+  <rect width="600" height="720" fill="url(#silkWeave)"/>
+  <path d="M0 570 Q300 540 600 570 L600 720 L0 720 Z" fill="#EAD4AA" opacity="0.55"/>
+  <g stroke="url(#goldLeaf)" stroke-width="1.3" fill="none" opacity="0.65">
+    <rect x="22" y="22" width="556" height="676" rx="4"/>
+    <path d="M22 66 Q45 44 66 22 M534 22 Q555 44 578 66 M22 654 Q45 676 66 698 M534 698 Q555 676 578 654"/>
+    <circle cx="300" cy="40" r="3" fill="#C8932E"/>
+  </g>
+  <g transform="translate(300,360) scale(1.16) translate(-300,-360)"><ellipse cx="300" cy="600" rx="185" ry="24" fill="url(#dropShadow)"/><g transform="translate(300,355) scale(1.05)">
+    <!-- Bamboo Kulo Body -->
+    <path d="M-155 -165 L155 -165 L130 140 Q0 220 -130 140 Z" fill="url(#bamboo)" stroke="#7A5218" stroke-width="4"/>
+    <!-- Gamcha Border -->
+    <path d="M-142 -152 L142 -152 L120 130 Q0 198 -120 130 Z" fill="none" stroke="url(#gamchaCheck)" stroke-width="22"/>
+    <path d="M-130 -140 L130 -140 L110 120 Q0 185 -110 120 Z" fill="#6B0F1F" stroke="url(#goldLeaf)" stroke-width="3"/>
+    <!-- Cowrie Shell (Kori) Border Dots -->
+    <ellipse cx="-105" cy="-130" rx="7" ry="11" fill="#FFFDF6" stroke="#C8932E" stroke-width="1.2"/><ellipse cx="-70" cy="-130" rx="7" ry="11" fill="#FFFDF6" stroke="#C8932E" stroke-width="1.2"/><ellipse cx="-35" cy="-130" rx="7" ry="11" fill="#FFFDF6" stroke="#C8932E" stroke-width="1.2"/><ellipse cx="0" cy="-130" rx="7" ry="11" fill="#FFFDF6" stroke="#C8932E" stroke-width="1.2"/><ellipse cx="35" cy="-130" rx="7" ry="11" fill="#FFFDF6" stroke="#C8932E" stroke-width="1.2"/><ellipse cx="70" cy="-130" rx="7" ry="11" fill="#FFFDF6" stroke="#C8932E" stroke-width="1.2"/><ellipse cx="105" cy="-130" rx="7" ry="11" fill="#FFFDF6" stroke="#C8932E" stroke-width="1.2"/>
+    <!-- Swastik & Kalka Center -->
+    <circle cx="0" cy="-10" r="68" fill="#FDF3DC" stroke="url(#goldLeaf)" stroke-width="3"/>
+    <g transform="translate(0,-15) scale(0.95)">
+    <path d="M0 -34 C12 -16 14 4 0 18 C-14 4 -12 -16 0 -34 Z" fill="#6B0F1F"/>
+    <path d="M-4 16 C-24 6 -34 -12 -26 -24 C-16 -12 -8 -2 -4 16 Z" fill="#6B0F1F" opacity="0.88"/>
+    <path d="M4 16 C24 6 34 -12 26 -24 C16 -12 8 -2 4 16 Z" fill="#6B0F1F" opacity="0.88"/>
+    <path d="M-8 18 C-34 16 -46 2 -44 -10 C-30 -2 -18 6 -8 18 Z" fill="#6B0F1F" opacity="0.72"/>
+    <path d="M8 18 C34 16 46 2 44 -10 C30 -2 18 6 8 18 Z" fill="#6B0F1F" opacity="0.72"/>
+  </g>
+    <text x="0" y="95" text-anchor="middle" fill="#F1D9A0" font-size="28" font-family="serif" font-weight="bold">শুভ বিবাহ</text>
+  </g></g>
+</svg>

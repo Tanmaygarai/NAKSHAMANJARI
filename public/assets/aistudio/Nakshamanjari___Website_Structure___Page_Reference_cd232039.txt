@@ -1,0 +1,97 @@
+Nakshamanjari - Website Structure & Page Reference
+Dec 5, 2026 · @tanmay
+Overview
+Nakshamanjari should follow the pattern both reference sites in your video use: one long home page built from horizontal carousels, each with a heading, a "View all" link and product cards that carry a discount badge and one action button.
+The video shows two stores:
+• Tanisha Fabrics (ethnic wear): Shop by Category, New Arrivals, Watch and Buy (video reels), Best Sellers banner and row, Shop by Price (ornate price badges), Ethnic Looks / Collection banners, Trending Now, then a customer reviews grid.
+• Jewellery store: a full-width festive hero banner, round-image Shop by Category, Shop Collection product row, "Celebrate in Golden Elegance" banner, Shop Bangle Category (round images), a Hair Accessories banner, and a floating WhatsApp button.
+Assumptions made (change any of them):
+• Nakshamanjari sells handcrafted art, craft and elegant lifestyle products (from the tagline "Art · Craft · Elegance"). All category names below are placeholders.
+• Orders are taken through WhatsApp plus an optional online payment, like the jewellery reference.
+• The video is low resolution, so section names are read from the visible headings only.
+Brand identity
+The logo sets a warm, royal, hand-crafted look: cream paper, deep maroon lettering, metallic gold ornaments (lotus, floral vine, flourish lines).
+RoleColour (approx.)UseBackgroundCream #FBF1DCPage background, cardsPrimaryDeep maroon #6B0F1FHeadings, buttons, footerAccentAntique gold #C8932EBorders, dividers, badges, iconsSoft accentLight gold #F1D9A0Hover states, section tintsTextDark brown #3A1F1ABody copy• Fonts: Tiro Bangla for the Bengali name and headings; Cormorant Garamond or Playfair Display for English headings; Poppins or Inter for body and buttons.
+• Ornaments: gold lotus divider between sections, thin gold line borders on cards, round category images with a gold ring, floral vine in the hero corner.
+• Tone: elegant and warm; Bengali and English labels side by side where it fits (e.g. ??????? / Collection).
+• Logo: place the supplied logo in the header (small, left) and the footer (large, centred).
+Sitemap
+The site has 12 pages; the home page does most of the selling.
+#PageRoutePurpose1Home/Long scrolling page of carousels and banners (next section)2All Products / Shop/shopFull grid with filters and sorting3Category page/category/:nameProducts of one category (e.g. Jewellery, Home Decor)4Collection page/collection/:nameCurated sets: Festive, Wedding, Gifts, New Arrivals, Best Sellers, Trending5Product detail/product/:idGallery, price, options, Add to Cart, Order on WhatsApp6Cart/cartItems, quantity, total7Checkout / Order/checkoutAddress form, payment or WhatsApp order8Wishlist/wishlistSaved products9About Us/aboutStory of Nakshamanjari, the artisans, values10Contact/contactForm, phone, WhatsApp, map, social links11Custom Orders/custom-orderRequest made-to-order work with photo upload12Policies & FAQ/policies, /faqShipping, returns, privacy, terms, common questionsHome page, top to bottom
+The home page has 14 sections in the scroll order your video follows.
+#SectionLayoutContent1Announcement barThin maroon strip"Free shipping above ?999 · Handmade with love"2HeaderSticky; logo left, menu centre, search / wishlist / cart rightHome, Shop, Collections, About, Contact3Hero bannerFull-width slider, 3-4 slides, "Shop Now" buttonFestive or seasonal collection with the floral ornament4Shop by CategoryRow of round (or arched) images with gold ring, scrolls sideways6-8 categories with name below5New ArrivalsProduct carousel + "View All" button6 cards: image, discount badge, name, price, old price, "Choose Options"6Watch and BuyVertical video reels carouselShort product videos; tap opens product7Best SellersWide banner, then a product carousel belowTop-selling products8Shop by PriceRow of ornate gold-bordered badgesUnder ?499, ?1,499, ?1,999, ?2,999, ?3,999, ?4,9999Collection bannersTwo or three side-by-side image bannersLooks / collections (e.g. Festive, Wedding, Gifts)10Trending NowProduct carousel"Fresh styles for your beautiful moments"11Feature banner + categoryFull-width banner, then round sub-category row and product rowOne hero category, like the bangle section in the jewellery site12Customer reviewsMasonry grid of review cardsStar rating, name, verified tick, review text13Trust strip4 icons in a rowHandmade, Secure payment, Easy returns, Pan-India delivery14FooterMaroon, four columnsLogo, quick links, policies, contact, social icons, newsletter boxSections 5, 7, 10 and 11 reuse one product-card component; sections 4 and 8 reuse one category-tile component.
+Inner pages
+Shop / Category / Collection
+• Breadcrumb, page title and a short line of text.
+• Left filter panel (category, price range, colour, material, availability); a drawer on mobile.
+• Sort dropdown: Newest, Price low to high, Price high to low, Best selling.
+• Product grid: 4 columns on desktop, 2 on mobile; load more button.
+Product detail
+• Image gallery with zoom and thumbnails; optional short video.
+• Name, rating, price, old price, discount percentage, stock status.
+• Option selectors (size, colour, variant), quantity, Add to Cart, Order on WhatsApp, wishlist heart.
+• Tabs: Description, Materials and care, Shipping and returns, Reviews.
+• "You may also like" carousel.
+Cart and Checkout
+• Cart: item rows, quantity stepper, remove, coupon box, subtotal.
+• Checkout: name, phone, address, pincode, payment choice (UPI / Card / Cash on delivery), order summary, or one-tap WhatsApp order message.
+• Order confirmation page with order number.
+About Us
+• Brand story, artisan photos, "Art · Craft · Elegance" values, a gold lotus divider between blocks.
+Contact
+• Form (name, phone, message), WhatsApp button, email, address, map embed, Instagram / Facebook / YouTube links.
+Custom Orders
+• Form with description, budget, deadline and image upload; sends to WhatsApp or email.
+Policies and FAQ
+• Shipping, returns and refunds, privacy, terms; FAQ as an accordion.
+Global components
+• Header: sticky; shrinks on scroll; search opens a full-width bar; cart icon shows item count.
+• Floating WhatsApp button: bottom-right on every page, green circle, opens a pre-filled chat.
+• Product card: discount badge top-left, wishlist heart top-right, image, name, price and old price, rating, full-width maroon "Choose Options" button; lifts slightly on hover.
+• Carousel: arrows on desktop, swipe on mobile, 6 cards visible on desktop, 2 on mobile.
+• Section heading: serif title centred, one-line subtitle, gold lotus divider underneath.
+• Footer: same on every page.
+• Mobile: hamburger menu, bottom navigation bar (Home, Shop, Wishlist, Cart), filters in a drawer.
+• Motion: gentle fade-and-rise on scroll; no heavy animation.
+Prompt for Google AI Studio
+Paste this into AI Studio (Build mode) and attach the logo and your reference video. Replace the bracketed category names with your real products.
+Build a responsive, multi-page e-commerce website for "?????????? (Nakshamanjari)" with the tagline "Art · Craft · Elegance". Use React + Tailwind CSS with React Router. Use the attached logo in the header and footer. Follow the layout pattern of the attached reference video (carousel-based home page like Tanisha Fabrics and the jewellery store).
+
+BRAND STYLE
+- Colours: background cream #FBF1DC, primary deep maroon #6B0F1F, accent antique gold #C8932E, light gold #F1D9A0, text dark brown #3A1F1A.
+- Fonts: Tiro Bangla (Bengali), Cormorant Garamond (English headings), Poppins (body).
+- Feel: royal, warm, handcrafted. Thin gold line borders, gold lotus divider under every section heading, round category images with a gold ring, soft shadows, gentle fade-up on scroll.
+
+GLOBAL
+- Announcement bar, sticky header (logo, menu: Home, Shop, Collections, About, Contact; search, wishlist, cart with count).
+- Floating green WhatsApp button bottom-right on every page.
+- Footer in maroon: logo, quick links, policies, contact, social icons, newsletter box.
+- Mobile: hamburger menu and bottom nav (Home, Shop, Wishlist, Cart).
+- Reusable ProductCard (discount badge, wishlist heart, image, name, price, old price, rating, maroon "Choose Options" button) and horizontal Carousel (arrows on desktop, swipe on mobile).
+
+HOME PAGE (in this order)
+1. Hero slider, 3 slides with "Shop Now".
+2. Shop by Category: round images in a scrolling row [Category 1-8].
+3. New Arrivals carousel with "View All".
+4. Watch and Buy: vertical video reels carousel.
+5. Best Sellers: wide banner, then product carousel.
+6. Shop by Price: ornate gold-bordered badges (Under ?499, ?1,499, ?1,999, ?2,999, ?3,999, ?4,999).
+7. Two or three side-by-side collection banners.
+8. Trending Now carousel.
+9. Featured category banner with round sub-categories and a product row.
+10. Customer reviews grid (stars, name, verified tick, text).
+11. Trust strip: Handmade, Secure payment, Easy returns, Delivery across India.
+
+OTHER PAGES
+- /shop and /category/:name: filters (category, price, colour, material), sort dropdown, 4-column grid (2 on mobile).
+- /collection/:name for Festive, Wedding, Gifts, New Arrivals, Best Sellers, Trending.
+- /product/:id: image gallery with zoom, price and discount, option selectors, quantity, Add to Cart, Order on WhatsApp, tabs (Description, Materials and care, Shipping and returns, Reviews), related products.
+- /cart and /checkout: quantity stepper, coupon box, address form, payment choice (UPI, Card, Cash on delivery) or WhatsApp order, confirmation page.
+- /wishlist, /about, /contact (form, WhatsApp, map, social links), /custom-order (description, budget, deadline, image upload), /policies and /faq (accordion).
+
+DATA
+- Create 24 sample products in a local JSON file with name, price, old price, category, images, rating, tags. Use placeholder images.
+- Save cart and wishlist in localStorage.
+
+QUALITY
+- Fully responsive, fast, accessible (alt text, focus states), clean component structure.

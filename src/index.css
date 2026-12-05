@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #FBF1DC;
+  --color-ivory: #FDF7EA;
+  --color-maroon: #6B0F1F;
+  --color-maroon-deep: #4E0A16;
+  --color-gold: #C8932E;
+  --color-gold-light: #F1D9A0;
+  --color-ink: #3A1F1A;
+  --color-ink-muted: #6E4A42;
+
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-bangla: "Tiro Bangla", Georgia, serif;
+  --font-sans: "Poppins", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #FBF1DC;
+    color: #3A1F1A;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .font-bangla {
+    font-family: var(--font-bangla);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hide scrollbars cleanly for horizontal carousels while keeping touch swipe */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
